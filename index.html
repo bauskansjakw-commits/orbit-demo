@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit — фокус без усилий</title>
+  <meta name="description" content="Демо-сайт вымышленного продукта Orbit: трекер фокуса и дел.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top"><span class="logo-dot"></span>Orbit</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Возможности</a>
+      <a href="#how">Как это работает</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Сменить тему">◐</button>
+      <a class="btn btn-small" href="#pricing">Начать</a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <span class="badge reveal">Демо-проект · вымышленный продукт</span>
+      <h1 class="reveal">Фокус, который<br><span class="grad">держит орбиту</span></h1>
+      <p class="lead reveal">Orbit собирает задачи, таймер и заметки в одном месте и показывает, на что на самом деле уходит ваше время.</p>
+      <div class="hero-cta reveal">
+        <a class="btn" href="#pricing">Попробовать бесплатно</a>
+        <a class="btn btn-ghost" href="#how">Как это работает</a>
+      </div>
+
+      <div class="timer-card reveal" id="timerCard">
+        <div class="ring">
+          <svg viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"/>
+          </svg>
+          <div class="ring-time" id="timeText">25:00</div>
+        </div>
+        <div class="timer-side">
+          <h3>Попробуйте прямо здесь</h3>
+          <p>Интерактивный таймер фокуса — это работающий пример на чистом JavaScript.</p>
+          <div class="timer-btns">
+            <button class="btn btn-small" id="startBtn">Старт</button>
+            <button class="btn btn-small btn-ghost" id="resetBtn">Сброс</button>
+          </div>
+          <div class="chips" id="modeChips">
+            <button class="chip active" data-min="25">25 мин</button>
+            <button class="chip" data-min="5">5 мин</button>
+            <button class="chip" data-min="50">50 мин</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat reveal"><b data-count="120000">0</b><span>пользователей</span></div>
+      <div class="stat reveal"><b data-count="38">0</b><span>% больше глубокой работы</span></div>
+      <div class="stat reveal"><b data-count="4.9" data-dec="1">0</b><span>средняя оценка</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <h2 class="reveal">Всё нужное — без лишнего</h2>
+      <div class="grid">
+        <article class="card reveal"><div class="ico">⏱</div><h3>Умный таймер</h3><p>Циклы фокуса и отдыха подстраиваются под ваш ритм.</p></article>
+        <article class="card reveal"><div class="ico">✓</div><h3>Задачи в потоке</h3><p>Быстрый ввод, теги и приоритеты за пару нажатий.</p></article>
+        <article class="card reveal"><div class="ico">📊 </div><h3>Честная аналитика</h3><p>Понятные графики: куда уходит время и когда вы наиболее продуктивны.</p></article>
+        <article class="card reveal"><div class="ico">🌙 </div><h3>Тёмная и светлая темы</h3><p>Переключайте оформление под настроение и время суток.</p></article>
+        <article class="card reveal"><div class="ico">🔔 </div><h3>Тихие напоминания</h3><p>Мягкие уведомления, которые не выбивают из работы.</p></article>
+        <article class="card reveal"><div class="ico">🔒 </div><h3>Приватность</h3><p>Данные хранятся у вас на устройстве, если вы так решите.</p></article>
+      </div>
+    </section>
+<section class="section" id="how">
+      <h2 class="reveal">Три шага к спокойному дню</h2>
+      <ol class="steps">
+        <li class="reveal"><span>1</span><div><h3>Запишите задачи</h3><p>Выгрузите всё из головы в список.</p></div></li>
+        <li class="reveal"><span>2</span><div><h3>Запустите фокус</h3><p>Выберите задачу и включите таймер.</p></div></li>
+        <li class="reveal"><span>3</span><div><h3>Посмотрите итоги</h3><p>Вечером Orbit покажет, что удалось сделать.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section" id="pricing">
+      <h2 class="reveal">Простые цены</h2>
+      <div class="switch reveal">
+        <span>Месяц</span>
+        <button class="toggle" id="billToggle" aria-label="Годовая оплата"><i></i></button>
+        <span>Год <em>−20%</em></span>
+      </div>
+      <div class="grid pricing">
+        <article class="card reveal"><h3>Старт</h3><div class="price"><b>0 ₽</b></div><ul><li>Таймер и задачи</li><li>7 дней истории</li><li>1 устройство</li></ul><a class="btn btn-ghost" href="#">Выбрать</a></article>
+        <article class="card featured reveal"><span class="badge small">Популярный</span><h3>Про</h3><div class="price"><b data-month="490" data-year="392">490</b> ₽<small>/мес</small></div><ul><li>Всё из «Старта»</li><li>Полная аналитика</li><li>Синхронизация устройств</li></ul><a class="btn" href="#">Выбрать</a></article>
+        <article class="card reveal"><h3>Команда</h3><div class="price"><b data-month="990" data-year="792">990</b> ₽<small>/мес</small></div><ul><li>Всё из «Про»</li><li>Общие проекты</li><li>Приоритетная поддержка</li></ul><a class="btn btn-ghost" href="#">Выбрать</a></article>
+      </div>
+    </section>
+
+    <section class="section narrow" id="faq">
+      <h2 class="reveal">Частые вопросы</h2>
+      <details class="reveal"><summary>Это настоящий продукт?</summary><p>Нет, Orbit — вымышленный продукт, сайт сделан как демонстрация вёрстки и интерактива.</p></details>
+      <details class="reveal"><summary>Нужны ли фреймворки?</summary><p>Нет. Только HTML, CSS и немного JavaScript — сайт открывается без сборки.</p></details>
+      <details class="reveal"><summary>Адаптивен ли сайт?</summary><p>Да, он корректно выглядит на телефоне, планшете и компьютере.</p></details>
+    </section>
+
+    <section class="cta reveal">
+      <h2>Готовы выйти на орбиту?</h2>
+      <a class="btn" href="#pricing">Начать бесплатно</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Orbit — демо-проект</span>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
